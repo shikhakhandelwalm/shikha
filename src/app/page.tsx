@@ -1,5 +1,5 @@
-import PortfolioV2 from "@/components/PortfolioV2";
+import { redirect } from "next/navigation";
 
 export default function Home() {
-  return <PortfolioV2 />;
+  redirect("/data-portfolio.html");
 }
