@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  async rewrites() {
-    return [{ source: "/", destination: "/data-portfolio.html" }];
+  async redirects() {
+    return [{ source: "/", destination: "/data-portfolio.html", permanent: false }];
   },
 };
 
